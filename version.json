@@ -1,0 +1,14 @@
+{
+  "versionCode": 12,
+  "versionName": "1.7.0",
+  "packageName": "com.fugit.temp",
+  "apkUrl": "https://www.fugit.us.ci/Fugit.apk",
+  "sha256": "9a46387ec9d0665dec8ec61d5fe9923c90ee2f5d6f38f0616b7b5556a0000e44",
+  "sizeBytes": 3916740,
+  "notes": [
+    "Thèmes clair et sombre dans les courriers, la FAQ et les informations légales",
+    "Choix du portrait dès la création et conservation de l’avatar par adresse",
+    "Verrouillage par code PIN, schéma, mot de passe ou authentification système",
+    "Mentions légales simplifiées"
+  ]
+}
