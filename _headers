@@ -1,0 +1,7 @@
+/version.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: no-store
+/Fugit.apk
+  Content-Type: application/vnd.android.package-archive
+  Cache-Control: no-cache
+  Content-Disposition: attachment; filename="Fugit.apk"
