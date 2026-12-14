@@ -1,0 +1,12 @@
+{
+  "versionCode": 20,
+  "versionName": "1.13.0",
+  "packageName": "com.fugit.temp",
+  "apkUrl": "https://www.fugit.us.ci/Fugit.apk",
+  "sha256": "2a16474e49f89a8cd3780749d5d2fb106ddde6d2e05554bea37e0db6509571c3",
+  "sizeBytes": 4125740,
+  "notes": [
+    "Badge bleu pour la boîte active",
+    "Quatre icônes de saison et retour au logo habituel après la campagne"
+  ]
+}
