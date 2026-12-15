@@ -1,0 +1,11 @@
+{
+  "versionCode": 25,
+  "versionName": "1.15.1",
+  "packageName": "com.fugit.temp",
+  "apkUrl": "https://www.fugit.us.ci/Fugit.apk",
+  "sha256": "514f0d147e2725f653daae16c747f6c6eedc60c6ec8c2cf5de178590deee3dbd",
+  "sizeBytes": 34077079,
+  "notes": [
+    "Flèche de retour réalignée dans les onglets Importer et Exporter."
+  ]
+}
