@@ -1,0 +1,13 @@
+{
+  "versionCode": 23,
+  "versionName": "1.14.2",
+  "packageName": "com.fugit.temp",
+  "apkUrl": "https://www.fugit.us.ci/Fugit.apk",
+  "sha256": "ab92d2ea3ab035b4176dde13dff4d7ba430cc3b7c1f74bf2eb17af80034a0611",
+  "sizeBytes": 34061851,
+  "notes": [
+    "Flèches de retour réalignées",
+    "Illustration et aide pour les domaines autorisés",
+    "Un seul APK universel"
+  ]
+}
