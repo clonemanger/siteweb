@@ -5,3 +5,7 @@
   Content-Type: application/vnd.android.package-archive
   Cache-Control: no-cache
   Content-Disposition: attachment; filename="Fugit.apk"
+
+/app-ads.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600

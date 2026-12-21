@@ -1,11 +1,13 @@
 {
-  "versionCode": 25,
-  "versionName": "1.15.1",
+  "versionCode": 31,
+  "versionName": "1.16.5",
   "packageName": "com.fugit.temp",
-  "apkUrl": "https://github.com/clonemanger/siteweb/releases/download/v1.15.1/Fugit.apk",
-  "sha256": "514f0d147e2725f653daae16c747f6c6eedc60c6ec8c2cf5de178590deee3dbd",
-  "sizeBytes": 34077079,
+  "apkUrl": "https://github.com/clonemanger/siteweb/releases/download/v1.16.5/Fugit.apk",
+  "sha256": "de1a227066323fd7b4fcff4a476877cf2467158c141b826d85424f69f5f6bb89",
+  "sizeBytes": 35321698,
   "notes": [
-    "Flèche de retour réalignée dans les onglets Importer et Exporter."
+    "Accueil plus compact dans Réception, Favoris et Archives",
+    "Bannière masquée quand aucune annonce ne charge",
+    "Offres Premium et paiement dans le navigateur"
   ]
 }
