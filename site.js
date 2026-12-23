@@ -24,6 +24,10 @@ get('cp').onclick=async()=>{
 }
 if(location.protocol!=='file:') fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{
  if(!/^[a-f0-9]{64}$/.test(v.sha256)||v.packageName!=='com.fugit.temp'||!(v.sizeBytes>0))return
+ if(!/^\d+\.\d+\.\d+$/.test(v.versionName) || !Array.isArray(v.notes))return
+ const url='https://github.com/clonemanger/siteweb/releases/download/v'+v.versionName+'/Fugit.apk'
+ if(v.apkUrl!==url)return
+ document.querySelectorAll('[data-apk]').forEach(el=>el.href=url)
  document.querySelectorAll('[data-version]').forEach(el=>el.textContent='v'+v.versionName)
  document.querySelectorAll('[data-size]').forEach(el=>el.textContent=(v.sizeBytes/1e6).toFixed(2).replace('.',',')+' Mo')
  get('hash').textContent=v.sha256

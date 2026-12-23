@@ -1,13 +1,14 @@
 {
-  "versionCode": 31,
-  "versionName": "1.16.5",
+  "versionCode": 37,
+  "versionName": "1.16.9",
   "packageName": "com.fugit.temp",
-  "apkUrl": "https://github.com/clonemanger/siteweb/releases/download/v1.16.5/Fugit.apk",
-  "sha256": "de1a227066323fd7b4fcff4a476877cf2467158c141b826d85424f69f5f6bb89",
-  "sizeBytes": 35321698,
+  "apkUrl": "https://github.com/clonemanger/siteweb/releases/download/v1.16.9/Fugit.apk",
+  "sha256": "149701135951a6ecdb1d732b4db1e91da68c7a9ac4b7263654aa25f9bf6fb0cc",
+  "sizeBytes": 35751608,
   "notes": [
-    "Accueil plus compact dans Réception, Favoris et Archives",
-    "Bannière masquée quand aucune annonce ne charge",
-    "Offres Premium et paiement dans le navigateur"
+    "Nouveau design des messages dans Fugit, en thème clair et sombre",
+    "Accès au support et aux mises à jour depuis les messages qui proposent ces actions",
+    "Deux jauges dans Premium pour suivre les adresses actives et les créations sur 24 h",
+    "Correction du quota Free affiché hors connexion et retrait de Start.io"
   ]
 }
